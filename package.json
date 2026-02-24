@@ -1,6 +1,6 @@
 {
   "name": "serverless",
-  "version": "3.50.0",
+  "version": "3.50.1",
   "description": "Serverless Framework - Build web, mobile and IoT applications with serverless architectures using AWS Lambda, Azure Functions, Google CloudFunctions & more",
   "preferGlobal": true,
   "homepage": "https://serverless.com/framework/docs/",
@@ -38,7 +38,7 @@
     "aws-sdk": "^2.1404.0",
     "bluebird": "^3.7.2",
     "cachedir": "^2.3.0",
-    "chalk": "^4.1.2",
+    "chalk": "4.1.2",
     "child-process-ext": "^2.1.1",
     "ci-info": "^3.8.0",
     "cli-progress-footer": "^2.3.2",
